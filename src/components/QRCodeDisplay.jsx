@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import QRCode from 'qrcode.react';
+import { QRCodeCanvas } from "qrcode.react";
 import { Copy, Download, RefreshCw } from 'lucide-react';
 
 const QRCodeDisplay = ({ sessionId, serverUrl, onRefresh }) => {
@@ -79,7 +79,7 @@ const QRCodeDisplay = ({ sessionId, serverUrl, onRefresh }) => {
       <div className="flex flex-col items-center space-y-6">
         {/* QR Code */}
         <div className="p-4 bg-white border rounded-lg">
-          <QRCode
+          <QRCodeCanvas
             id="qrcode-canvas"
             value={qrData}
             size={256}
